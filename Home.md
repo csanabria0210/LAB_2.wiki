@@ -29,7 +29,5 @@ Después se procede a  encender la Vlan nativa con el comando “switchport trun
  <img width="611" alt="Captura de Pantalla 2022-09-26 a la(s) 9 18 19 p m" src="https://user-images.githubusercontent.com/72806691/192416240-021f5b56-4229-4817-9455-516c2d094580.png">
 <img width="600" alt="Captura de Pantalla 2022-09-26 a la(s) 9 19 58 p m" src="https://user-images.githubusercontent.com/72806691/192416406-a6bb7b8d-dcb2-4914-82b4-bb6a45a960f7.png">
 
-
-
-
+<img width="400" alt="Captura de Pantalla 2022-09-26 a la(s) 9 22 10 p m" src="https://user-images.githubusercontent.com/72806691/192416702-83908924-5063-4f96-83ca-3e5fc6403386.png">
 
