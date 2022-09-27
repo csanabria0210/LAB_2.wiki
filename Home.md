@@ -46,6 +46,8 @@ LA CONTRASEÑA PARA TODO ES : **Cisco**
 
 ● Networking Essentials. Module Group 5. Disponible en su netacad.
 
+● 1.1.4packet-tracer-create-realistic-structured-cablinginthe-physical-workspaceand-cabling-devices-ina-rack 
+
 
 
 
