@@ -21,10 +21,15 @@ Después se procede a  encender la Vlan nativa con el comando “switchport trun
 -las IP se asignaron de forma estática a cada pc dependiendo de las instrucciones dadas después de la parte de topología y cableado
 -anexos de verificación:
 
-<img width="344" alt="Captura de Pantalla 2022-09-26 a la(s) 9 12 12 p m" src="https://user-images.githubusercontent.com/72806691/192415489-c4ac9bc2-20ad-4ee9-8ffc-4ac01faf1c23.png">
+ <img width="344" alt="Captura de Pantalla 2022-09-26 a la(s) 9 12 12 p m" src="https://user-images.githubusercontent.com/72806691/192415489-c4ac9bc2-20ad-4ee9-8ffc-4ac01faf1c23.png">
 .
-<img width="346" alt="Captura de Pantalla 2022-09-26 a la(s) 9 12 02 p m" src="https://user-images.githubusercontent.com/72806691/192415504-7c15323b-23ca-4f95-8a98-e5241d1da5ba.png">
+ <img width="346" alt="Captura de Pantalla 2022-09-26 a la(s) 9 12 02 p m" src="https://user-images.githubusercontent.com/72806691/192415504-7c15323b-23ca-4f95-8a98-e5241d1da5ba.png">
+
 .
+ <img width="611" alt="Captura de Pantalla 2022-09-26 a la(s) 9 18 19 p m" src="https://user-images.githubusercontent.com/72806691/192416240-021f5b56-4229-4817-9455-516c2d094580.png">
+<img width="600" alt="Captura de Pantalla 2022-09-26 a la(s) 9 19 58 p m" src="https://user-images.githubusercontent.com/72806691/192416406-a6bb7b8d-dcb2-4914-82b4-bb6a45a960f7.png">
+
+
 
 
 
