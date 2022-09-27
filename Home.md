@@ -39,7 +39,13 @@ Después se procede a  encender la Vlan nativa con el comando “switchport trun
 <img width="360" alt="Captura de Pantalla 2022-09-26 a la(s) 9 27 50 p m" src="https://user-images.githubusercontent.com/72806691/192417452-f084527b-f356-4b7c-9323-4ef2736f0c23.png">
 
 
+
 LA CONTRASEÑA PARA TODO ES : **Cisco**
+
+● Juan M. Aranda. Cisco Switch - Basic configuration. Slides. Disponible en OneNote.
+
+● Networking Essentials. Module Group 5. Disponible en su netacad.
+
 
 
 
