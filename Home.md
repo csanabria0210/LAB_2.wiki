@@ -1,4 +1,30 @@
 Welcome to the LAB_2 wiki!
 1. video explicativo del desarrollo del laboratorio.
 https://unisabanaedu-my.sharepoint.com/:v:/g/personal/andreslato_unisabana_edu_co/EbmDNx-17r1PoTwkIyTUncEB0OX64VJWb1DrC6scrwWUPg
-2. archivo
+2.PASOS :  
+- Se armo la topologia dada y el cableado estructurado, en este caso la topologia es de tipo arbol y se utilizaron; cables de cobre trenzado, 4 racks, 7 patch pannels , 3 switch adicionales a los dos que estaban en el archivo previamente instalado, de nombre Unisabana, un router, 19 computadores, 19 copper wall mount.
+- Para mejorar la imagen de la sala de redes se gestionaron los cables y se hizo bend Point.
+- se configuraron los switches y los routers utilizando los comandos dados en clase:
+
+<img width="530" alt="Captura de Pantalla 2022-09-26 a la(s) 8 53 01 p m" src="https://user-images.githubusercontent.com/72806691/192412821-1dfc2e4f-5bf7-48ba-9c0a-2e2851eff06f.png">
+
+-Para la creación de las  VLANs primero se debe apagar las interfaces en los rangos en los cuales no se utilizará y asignarles “no shutdown” a las que si son necesarias. 
+
+Después se procede a  encender la Vlan nativa con el comando “switchport trunk native vlan 99”, después se crean las VLANs dándoles los nombres requeridos para el laboratorio, los cuales son: para la VLAN 30 **tecnología**, Para la VLAN 15 **marketing** y para la VLAN 10 es **tesorería**, se les da a cada una un rango de interfaces y se les asigna una IP con la máscara de subred. correspondiente, para estar seguro de que las VLANs fueron creadas y asignadas correctamente se puede utilizar el comando ”Show vlan brief” y con este comando podemos rectificar que todo quedo bien,  y con esto ya estarían creadas y configuradas correctamente las VLANs
+<img width="1163" alt="Captura de Pantalla 2022-09-26 a la(s) 8 49 47 p m" src="https://user-images.githubusercontent.com/72806691/192413034-51fd96ad-707a-4a3a-8d01-df29112a1b86.png">
+
+- siguiendo con las configuraciones básicas, se procede a realizar la del router y sub interfaces
+<img width="725" alt="Captura de Pantalla 2022-09-26 a la(s) 9 03 25 p m" src="https://user-images.githubusercontent.com/72806691/192414445-f1f6e8f4-d325-4ba8-957e-5c199f324017.png">
+- también se procuro hacer la configuración "remota" o "telnet": primero conectando los cables de los computadores a los switches, con cable de consola y después de hacer los procedimientos necesarios. Obtener una conexión remota y segura.
+- finalmente se verifica el protocolo STP establecido con el comando "show spanning-tree" e identificamos los puertos raíz y los designados.
+
+-las IP se asignaron de forma estática a cada pc dependiendo de las instrucciones dadas después de la parte de topología y cableado
+-anexos de verificación:
+
+<img width="344" alt="Captura de Pantalla 2022-09-26 a la(s) 9 12 12 p m" src="https://user-images.githubusercontent.com/72806691/192415489-c4ac9bc2-20ad-4ee9-8ffc-4ac01faf1c23.png">
+.
+<img width="346" alt="Captura de Pantalla 2022-09-26 a la(s) 9 12 02 p m" src="https://user-images.githubusercontent.com/72806691/192415504-7c15323b-23ca-4f95-8a98-e5241d1da5ba.png">
+.
+
+
+
